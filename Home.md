@@ -1,1 +1,3 @@
-Welcome to the simplex-architectures wiki!
+* Getting started
+* Usage & features
+* [Experimental results](test)
